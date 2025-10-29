@@ -1,0 +1,32 @@
+[
+    {
+        "nome": "mouse",
+        "quant": 5,
+        "marca": "BRIGHT"
+    },
+    {
+        "nome": "teclado",
+        "quant": 10,
+        "marca": "BRIGHT"
+    },
+    {
+        "nome": "pen drive",
+        "quant": 12,
+        "marca": "SANS"
+    },
+    {
+        "nome": "ssd 256",
+        "quant": 8,
+        "marca": "KINGSTON"
+    },
+    {
+        "nome": "ssd 512",
+        "quant": 6,
+        "marca": "KINGSTON"
+    },
+    {
+        "nome": "fone",
+        "quant": 55,
+        "marca": "sony"
+    }
+]
